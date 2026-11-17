@@ -19,6 +19,16 @@
         "icon": "book",
         "groups": [
           {
+            "group": "About",
+            "pages": [
+              {
+                "title": "Welcome",
+                "path": "welcome"
+              }
+            ],
+            "path": "about"
+          },
+          {
             "group": "Start Here",
             "icon": "rocket",
             "pages": [
@@ -31,49 +41,35 @@
                 "title": "Quickstart",
                 "path": "quickstart",
                 "icon": "zap"
-              },
-              {
-                "title": "Components",
-                "path": "components",
-                "icon": "code"
               }
             ]
           },
           {
-            "group": "Components",
-            "icon": "layers",
+            "group": "Integration",
             "pages": [
               {
-                "title": "Images",
-                "path": "components/images",
-                "icon": "image"
+                "title": "Salesforce",
+                "path": "salesforce"
               },
               {
-                "title": "Cards",
-                "path": "components/cards",
-                "icon": "square"
+                "title": "HubSpot",
+                "path": "hubspot"
               },
               {
-                "title": "Code",
-                "path": "components/code",
-                "icon": "code"
+                "title": "Slack",
+                "path": "slack"
               },
               {
-                "title": "Callouts",
-                "path": "components/callouts",
-                "icon": "message-square"
-              },
-              {
-                "title": "Steps",
-                "path": "components/steps",
-                "icon": "list-ordered"
-              },
-              {
-                "title": "Tabs",
-                "path": "components/tabs",
-                "icon": "columns"
+                "title": "AWS",
+                "path": "aws"
               }
-            ]
+            ],
+            "path": "integration"
+          },
+          {
+            "group": "MCP server",
+            "pages": [],
+            "path": "mcp-server"
           }
         ]
       },
@@ -99,7 +95,21 @@
         ]
       },
       {
-        "tab": "Contact me",
+        "tab": "Blog",
+        "pages": [
+          {
+            "title": "Changelog",
+            "path": "changelog",
+            "icon": "history"
+          },
+          {
+            "group": "Casestudies",
+            "pages": []
+          }
+        ]
+      },
+      {
+        "tab": "Support",
         "pages": [
           {
             "title": "Help Center",
@@ -127,29 +137,9 @@
                 "path": "help-center/troubleshooting/install-error"
               }
             ]
-          },
-          {
-            "group": "Guides",
-            "icon": "book-open",
-            "expandable": false,
-            "pages": [
-              {
-                "title": "Create Your First Page",
-                "path": "help-center/guides/setup-project"
-              }
-            ]
           }
-        ]
-      },
-      {
-        "tab": "Blog",
-        "pages": [
-          {
-            "title": "Changelog",
-            "path": "changelog",
-            "icon": "history"
-          }
-        ]
+        ],
+        "path": "support"
       }
     ]
   },
@@ -157,5 +147,6 @@
   "template": "atlas",
   "footer": {
     "copyright": "2026 Puler Inc. All rights deserved"
-  }
+  },
+  "initialRoute": "welcome"
 }
