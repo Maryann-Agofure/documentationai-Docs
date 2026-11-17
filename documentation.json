@@ -2,10 +2,14 @@
   "name": "Starter Kit",
   "colors": {
     "light": {
-      "brand": "#F97316"
+      "brand": "#7477c8",
+      "heading": "#1a1a1a",
+      "text": "#374151"
     },
     "dark": {
-      "brand": "#FDBA74"
+      "brand": "#fdf172",
+      "heading": "#f2f2f2",
+      "text": "#c1c1c1"
     }
   },
   "navigation": {
@@ -95,8 +99,7 @@
         ]
       },
       {
-        "tab": "Help Center",
-        "icon": "help-circle",
+        "tab": "Contact me",
         "pages": [
           {
             "title": "Help Center",
@@ -139,8 +142,7 @@
         ]
       },
       {
-        "tab": "Changelog",
-        "icon": "clock",
+        "tab": "Blog",
         "pages": [
           {
             "title": "Changelog",
@@ -150,5 +152,10 @@
         ]
       }
     ]
+  },
+  "description": "Sample documentation for a partnership B2B company.",
+  "template": "atlas",
+  "footer": {
+    "copyright": "2026 Puler Inc. All rights deserved"
   }
 }
